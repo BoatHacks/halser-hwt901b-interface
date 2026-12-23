@@ -99,7 +99,7 @@ under `sensors.halser-hwt901b.*`: `systemHz`, `freeMemory`, `uptime`,
 
 ## Dependencies
 
-- SensESP 3.2.0 — IoT framework (WiFi, web UI, Signal K)
+- SensESP, pinned to upstream `49fdb8a` (3.6.0 + SignalK/SensESP#1096) — IoT framework (WiFi, web UI, Signal K)
 - NMEA2000-library — NMEA 2000 message handling
 - NMEA2000_twai — ESP32 TWAI (CAN) driver
 - Adafruit NeoPixel — RGB LED control
